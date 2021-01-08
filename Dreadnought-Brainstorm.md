@@ -31,3 +31,7 @@ Collisions
 * Smaller Ships
 * Same size ship
 * Larger ship
+
+Ubiquitous Language
+- tsratsra
+- tsratsra
