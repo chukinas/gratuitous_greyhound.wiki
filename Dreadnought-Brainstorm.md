@@ -33,7 +33,7 @@ Collisions
 * Larger ship
 
 Ubiquitous Language
-- PATH: the route a ship takes around the map. It is the end result of default and explicit orders.
+- (COMMAND) PATH: the sum total of all COMMANDs issued to a ship. It specifies the ship's ROUTE and SPECIAL ORDERs. 
 - CURRENT PATH: the path a ship will take if no new orders are placed.
 - (PATH) ELEMENT: 
 - CURRENT (PATH) ELEMENT
