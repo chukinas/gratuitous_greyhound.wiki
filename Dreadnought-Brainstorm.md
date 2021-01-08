@@ -33,5 +33,10 @@ Collisions
 * Larger ship
 
 Ubiquitous Language
-- tsratsra
-- tsratsra
+- PATH: the route a ship takes around the map. It is the end result of default and explicit orders
+- CURRENT PATH: the path a ship will take if no new orders are placed.
+- (PATH) ELEMENT: 
+- CURRENT (PATH) ELEMENT
+- TIME UNIT: 
+- COMMAND: e.g. `Right, Speed 3, 45deg`, or `Straight, Speed 1`. In the earlier phases of development, a command has a duration of 1 TIME UNIT. Later, commands may have higher durations, but probably always in TIME UNIT multiples.
+- COMMAND CARD: something like a poker deck playing card, showing a COMMAND. This COMMAND CARD can be drag-and-dropped onto a ship's PATH ELEMENT to change its PATH.
