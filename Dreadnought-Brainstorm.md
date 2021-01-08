@@ -33,7 +33,7 @@ Collisions
 * Larger ship
 
 Ubiquitous Language
-- (COMMAND) PATH: the sum total of all COMMANDs issued to a ship. It specifies the ship's ROUTE and ACTIONs. 
+- (COMMAND) PATH: the sum total of all COMMANDs issued to a ship. It specifies the ship's ROUTE and ACTIONs. Question: should this be called the command queue instead? Then path can go back to being just about movement.
 - ROUTE: a sub-set of PATH, this controls a UNIT's movement.
 - ACTION: a part of PATH, an action lets a unit do something special, like boost its firepower or -rate, for some duration.
 - (PATH) ELEMENT: The game is broken up into discrete time chunks, each of which is an ELEMENT and has a duration of one TIME UNIT. ELEMENT and TIME UNIT are almost synonymous. Every player and unit perceives ELEMENTs the same. In other words, at any one point in real time, every player/unit is e.g. 32% through the 15th ELEMENT.
