@@ -41,4 +41,5 @@ Ubiquitous Language
 - COMMAND: e.g. `Right, Speed 3, 45deg`, or `Straight, Speed 1`. In the earlier phases of development, a command has a duration of 1 TIME UNIT. Later, commands may have higher durations, but probably always in TIME UNIT multiples.
 - (COMMAND) CARD: something like a poker deck playing card, showing a COMMAND. This COMMAND CARD can be drag-and-dropped onto a ship's PATH ELEMENT to change its PATH.
 - (COMMAND) DECK: A collection of CARDS. Each UNIT starts with its own COMMAND DECK. Each of a DECK's CARDs is in *one* of the following states at any one time: draw deck, path, river, discard, destroyed. Question: should there be a discard pile at all? If yes, should there be some mechanism to shuffle it back into the draw deck? 
-- UNIT: a large ship or squadron of smaller ships 
+- (PC, or PLAYER CHARACTER) UNIT: a large ship or squadron of smaller ships
+- NPC, or NON-PLAYER CHARACTER UNIT: a unit that does not have a command deck, but is either guided automatically by a PC UNIT's AI, or initiated via COMMAND. Examples include spotter teams, fighter-bomber aircraft. 
