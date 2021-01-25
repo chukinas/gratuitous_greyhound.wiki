@@ -15,6 +15,15 @@ Orders
 * Ram?
 * Board?
 
+Damage
+* Perhaps ships have a classic health stat. Run it to zero and you're dead. If you hit a halfway point, you're at reduced capacity (like in new Dystopian Wars)
+* Maybe health is instead represented by your deck of cards. If that's the case, larger ships need to either be harder to damage in the first place, or they need to have larger decks. I like the idea of the a big hit doing a single kind of damage. For example, a shell hit might reduce firepower or accuracy. Torpedoes might impact speed or turning. 
+* Maybe damage is represented by damage cards, similar to Curse cards in Dominion. These could either replace cards in your deck or just add to them. 
+* Or maybe damage just removes cards
+* Or maybe damage changes cards. For examgle, all your turns (L and R) get +15deg added to them.
+
+Decision Space
+
 Weapon Types
 * Turret (turn speed, barrel count, reload rate, range, LOS angles)
 * Torpedoes
