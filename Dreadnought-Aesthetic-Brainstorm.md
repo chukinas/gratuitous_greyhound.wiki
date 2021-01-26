@@ -4,6 +4,7 @@ https://carbone.io/
 http://www.battle-of-jutland.com/jutland-main-fleet.htm
 
 ![](http://www.battle-of-jutland.com/images/jutland-map-1910.gif)
+![](http://www.battle-of-jutland.com/images/jutland-map-2000.jpg)
 
 https://commons.wikimedia.org/wiki/File:Battle_of_Coronel_map_(relief).jpg
 
