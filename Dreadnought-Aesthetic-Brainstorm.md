@@ -8,3 +8,7 @@ http://www.battle-of-jutland.com/jutland-main-fleet.htm
 https://commons.wikimedia.org/wiki/File:Battle_of_Coronel_map_(relief).jpg
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Battle_of_Coronel_map_%28relief%29.jpg/600px-Battle_of_Coronel_map_%28relief%29.jpg)
+
+https://www.ww2-weapons.com/battle-of-jutland/
+
+![](https://ww2-weapons.com/wp-content/uploads/2016/05/map-juetland-280x300.jpg)
