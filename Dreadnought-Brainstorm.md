@@ -53,3 +53,6 @@ Ubiquitous Language
 - (PC, or PLAYER CHARACTER) UNIT: a large ship or squadron of smaller ships
 - NPC, or NON-PLAYER CHARACTER UNIT: a unit that does not have a command deck, but is either guided automatically by a PC UNIT's AI, or initiated via COMMAND. Examples include spotter teams, fighter-bomber aircraft. 
 - LOCK DURATION: COMMANDS that are within X ELEMENTS of their UNIT become locked and can no longer be removed, moved, or overridden. Though perhaps there may someday be a CARD whose special power is that it can be placed on a locked ELEMENT.
+
+# Quick Notes
+- look into Captain Sonor
