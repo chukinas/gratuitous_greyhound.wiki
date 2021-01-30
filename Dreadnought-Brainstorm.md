@@ -56,3 +56,4 @@ Ubiquitous Language
 
 # Quick Notes
 - look into Captain Sonor
+- how upgrade cards? When they fall off the track? Are there powerups on the board? Combine cards? 
