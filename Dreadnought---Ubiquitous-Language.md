@@ -1,3 +1,4 @@
+- ARENA: that which includes everything that has "physical" dimension in the game world. It includes ships (units), terrain, paths, etc. 
 - (COMMAND) PATH: the sum total of all COMMANDs issued to a ship. It specifies the ship's ROUTE and ACTIONs. Question: should this be called the command queue instead? Then path can go back to being just about movement.
 - ROUTE: a sub-set of PATH, this controls a UNIT's movement.
 - ACTION: a part of PATH, an action lets a unit do something special, like boost its firepower or -rate, for some duration.
