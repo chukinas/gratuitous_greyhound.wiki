@@ -41,6 +41,13 @@ Collisions
 * Same size ship
 * Larger ship
 
+Customization
+Spend points on custom features
+* turret count
+* turret type, speed, etc
+* ship speed, size, shape
+* armor - deck, belt
+* ship count
 
 # Quick Notes
 - look into Captain Sonor
