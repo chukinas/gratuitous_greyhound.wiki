@@ -52,3 +52,7 @@ Spend points on custom features
 # Quick Notes
 - look into Captain Sonor
 - how upgrade cards? When they fall off the track? Are there powerups on the board? Combine cards? 
+- currents and wind? - Think, Sails of glory. There could be some areas that have mad currents. This would be reflected in the move previews.
+- Depth... Maybe some areas aren't mapped out. To drive through them to quickly would be to risk disaster.
+- Whirlpool
+- Weapons that knock enemy ship off course. Or more generally, have any ability to move other ships (think: twin tin bots zap)
