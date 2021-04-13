@@ -56,3 +56,4 @@ Spend points on custom features
 - Depth... Maybe some areas aren't mapped out. To drive through them to quickly would be to risk disaster.
 - Whirlpool
 - Weapons that knock enemy ship off course. Or more generally, have any ability to move other ships (think: twin tin bots zap)
+- What if, instead of multi-turn planning for large ships, turns-beget-turns curve is really slow?
