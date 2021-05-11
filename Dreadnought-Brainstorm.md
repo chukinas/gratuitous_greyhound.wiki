@@ -5,34 +5,23 @@ Ship Types
   * Aircraft do not reduce FOW
 * Submarine (very slow, medium sight, enemy must be very close to see)
 
-Orders
-* Ahead (1, 2, 3x)
-* Turn (R/L, 1/2/3, angle)
+Special Orders
 * Increase firepower
-* Maybe orders can be "transparent", so that a firepower card can be played overtop a movement card)
 * Deploy (during this move, if ship runs aground, it transforms into an island fortress)
-* Evasive (increase dodge, decrease own accuracy, can't fire torpedoes)
+* Evasive / Brace for impact (increase dodge, decrease own accuracy, can't fire torpedoes)
 * Ram?
 * Board?
 
-Damage
+Damage / Defence
 * Perhaps ships have a classic health stat. Run it to zero and you're dead. If you hit a halfway point, you're at reduced capacity (like in new Dystopian Wars)
-* Maybe health is instead represented by your deck of cards. If that's the case, larger ships need to either be harder to damage in the first place, or they need to have larger decks. I like the idea of the a big hit doing a single kind of damage. For example, a shell hit might reduce firepower or accuracy. Torpedoes might impact speed or turning. 
-* Maybe damage is represented by damage cards, similar to Curse cards in Dominion. These could either replace cards in your deck or just add to them. 
-* Or maybe damage just removes cards
-* Or maybe damage changes cards. For examgle, all your turns (L and R) get +15deg added to them.
-
-Decision Space
+* Armor Class (likelihood of a hit doing damage)
+* Torpedo nets
+* Size (likelihood of being hit) - len, width, height?
 
 Weapon Types
 * Turret (turn speed, barrel count, reload rate, range, LOS angles)
 * Torpedoes
 * Aircraft
-
-Ship Defense
-* Armor Class (likelihood of a hit doing damage)
-* Torpedo nets
-* Size (likelihood of being hit) - len, width, height?
 
 Collisions
 * Islands
@@ -48,6 +37,7 @@ Spend points on custom features
 * ship speed, size, shape
 * armor - deck, belt
 * ship count
+* Maybe You can build your own ships given a set of hulls, turrets, and non-rendered things like fighter complement, turret speed, bore size, armor, etc.
 
 # Quick Notes
 - look into Captain Sonor
