@@ -49,3 +49,4 @@ Spend points on custom features
 - What if, instead of multi-turn planning for large ships, turns-beget-turns curve is really slow? In other words, In order to make a tight turn, you first have to make a tiny turn this turn, which unlocks a much tighter turn next turn.
 - Ships come in three sizes - Small, medium, and large. Small require no planning, Medium 1 turn ahead, and Large 2 turns.
 - For ships to remain in a battleline, all planning must be done ahead according to the largest ship in the group, but at a minimum 1 turn ahead.
+* "Leadership" as a resource. The more planning ahead you do, the more leadership you build up. The more last-minute things you do, the more you use it up.
