@@ -57,3 +57,5 @@ Spend points on custom features
 - Whirlpool
 - Weapons that knock enemy ship off course. Or more generally, have any ability to move other ships (think: twin tin bots zap)
 - What if, instead of multi-turn planning for large ships, turns-beget-turns curve is really slow? In other words, In order to make a tight turn, you first have to make a tiny turn this turn, which unlocks a much tighter turn next turn.
+- Ships come in three sizes - Small, medium, and large. Small require no planning, Medium 1 turn ahead, and Large 2 turns.
+- For ships to remain in a battleline, all planning must be done ahead according to the largest ship in the group, but at a minimum 1 turn ahead.
