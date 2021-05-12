@@ -50,3 +50,4 @@ Spend points on custom features
 - Ships come in three sizes - Small, medium, and large. Small require no planning, Medium 1 turn ahead, and Large 2 turns.
 - For ships to remain in a battleline, all planning must be done ahead according to the largest ship in the group, but at a minimum 1 turn ahead.
 * "Leadership" as a resource. The more planning ahead you do, the more leadership you build up. The more last-minute things you do, the more you use it up.
+* Maybe each battlegroup (or maybe even every unit) could have a percent-fog-of-war (%FoW). You would see the units on the screen, but there would be a track or number showing the uncertainty of its current position / activity.
