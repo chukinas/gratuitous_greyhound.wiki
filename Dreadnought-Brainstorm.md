@@ -53,3 +53,31 @@ Spend points on custom features
 * Maybe each battlegroup (or maybe even every unit) could have a percent-fog-of-war (%FoW). You would see the units on the screen, but there would be a track or number showing the uncertainty of its current position / activity.
 * Kamikaze boats
 * large explosions that hurt nearby units
+* Skills
+  * Speed up
+  * Slow down
+  * reduce inertia
+  * shields
+  * torpedo nets
+  * night fighting
+  * some have cool down?
+* Damage can affect...
+  * speed, maneuver, focus / aim
+  * knock out individual turrets
+* fire on single ship to do more damage?
+* HP/AP Shells
+* Citadel
+* Take on water vs. explode
+* area control
+
+* objectives
+* a la rockets, move straight, next turn for increased accuracy and keep in sights
+lobbed weapon - correctly target lock 2 turns
+"Focus" currcy. Small ships can attack larger, not hurt it, but decrease its focus - "disruption"
+lucky one-shots
+crew health
+neutral heavy that just patrols around
+shields
+cloak
+command currency?
+uboat
